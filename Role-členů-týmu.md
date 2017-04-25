@@ -11,7 +11,7 @@ Zpracovat zdrojová data ve formátech CSV (datacatalog.worldbank.org) a HTML (b
 
 ## API - Honza
 
-API, které bude pokládat dotazy na XML databázi, a vracet je pomocí RESTful rozhraní ve formátu XML.
+RESTful API ve formátu XML, které bude načítat data z XML databáze.
 
 ## Client - Erik
 
