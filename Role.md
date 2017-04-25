@@ -13,3 +13,5 @@ API se bude dotazovat na XML databázi a bude data poskytovat přes RESTful rozh
 # Client - Erik
 
 Client bude napsaný v JavaScriptu. Pomocí REST API se bude dotazovat na data, bude je filtrovat a vykreslovat v grafech.
+
+https://colorlib.com/polygon/gentelella/index.html
