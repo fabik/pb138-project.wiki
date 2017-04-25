@@ -1,6 +1,6 @@
 # Projekt PB138: Srovnání a vizualizace ekonomických údajů
 
-Vede: [RNDr. Adam Rambousek, Ph.D.](https://is.muni.cz/auth/osoba/60380)
+Vedoucí: [RNDr. Adam Rambousek, Ph.D.](https://is.muni.cz/auth/osoba/60380)
 
 Studenti:
 - [Jan-Sebastian Fabík](https://is.muni.cz/auth/osoba/433385)
