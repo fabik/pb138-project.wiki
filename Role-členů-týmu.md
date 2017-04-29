@@ -11,10 +11,10 @@ Zpracovat zdrojová data ve formátech CSV (datacatalog.worldbank.org) a HTML (b
 
 ## API - Honza
 
-RESTful API ve formátu XML, které bude načítat data z XML databáze.
+RESTful API ve formátu XML, které bude zprostředkovávat přístup k XML databázi.
 
 ## Client - Erik
 
-Uživatelské rozhraní, které se bude pomocí API dotazovat na data, a prezentovat je ve formě grafů s možností filtrování.
+Uživatelské rozhraní, které se bude pomocí API dotazovat na data a prezentovat je ve formě grafů s možností filtrování.
 
 - https://colorlib.com/polygon/gentelella/index.html
