@@ -5,7 +5,6 @@ V rámci projektu bude vytvořena XML databáze s makroekonomickými údaji, API
 XML databáze bude běžet na engine [BaseX](http://basex.org/) a bude vygenerována pomocí Java aplikace z veřejně dostupných zdrojů na webových stránkách:
 
 - http://datacatalog.worldbank.org/
-- http://bigmacindex.org/
 
 Data na webu datacatalog.worldbank.org lze stáhnout ve formátu CSV. Pro vygenerování XML zde bude použito Java API for XML Processing.
 
