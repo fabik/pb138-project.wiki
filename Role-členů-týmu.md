@@ -3,7 +3,6 @@
 Vytáhnout z veřejně dostupných zdrojů zajímavé informace a připravit pro tato data XML schéma.
 
 - http://datacatalog.worldbank.org/
-- http://bigmacindex.org/
 
 ## Příprava XML databáze - Michal
 
