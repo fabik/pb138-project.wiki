@@ -2,13 +2,9 @@ V rámci projektu bude vytvořena XML databáze s makroekonomickými údaji, API
 
 ## XML databáze
 
-XML databáze bude běžet na engine [BaseX](http://basex.org/) a bude vygenerována pomocí Java aplikace z veřejně dostupných zdrojů na webových stránkách:
-
-- http://datacatalog.worldbank.org/
+XML databáze bude běžet na engine [BaseX](http://basex.org/) a bude vygenerována pomocí Java aplikace z veřejně dostupných zdrojů na webových stránkách http://datacatalog.worldbank.org/
 
 Data na webu datacatalog.worldbank.org lze stáhnout ve formátu CSV. Pro vygenerování XML zde bude použito Java API for XML Processing.
-
-Web bigmacindex.org obsahuje data ve formátu HTML. Pro konverzi dat z formátu HTML do XML bude použita XSLT transformace.
 
 Formát XML databáze je dán jejím [XML schématem](https://github.com/fabik/pb138-project/blob/master/data/Makro_Data_Schema.xsd).
 
